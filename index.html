@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lesson</title>
+  </head>
+  <body>
+    <style>
+      html,
+      body {
+        font-family: sans-serif;
+        background: #eeaeca;
+        background: radial-gradient(
+          circle,
+          rgba(238, 174, 202, 1) 0%,
+          rgba(148, 187, 233, 1) 100%
+        );
+      }
+      form {
+        margin-top: 100px;
+        justify-content: center;
+        text-align: center;
+        align-items: center;
+        gap: 100px;
+      }
+      input {
+        background: #2a7b9b;
+        background: linear-gradient(
+          90deg,
+          rgba(42, 123, 155, 1) 7%,
+          rgba(114, 252, 162, 1) 49%,
+          rgba(237, 221, 83, 1) 95%
+        );
+        border: none;
+        width: 200px;
+        height: 30px;
+        padding-left: 20px;
+        border-radius: 4px;
+      }
+      button {
+        background: #833ab4;
+        background: linear-gradient(
+          90deg,
+          rgba(131, 58, 180, 1) 5%,
+          rgba(253, 29, 29, 1) 52%,
+          rgba(252, 176, 69, 1) 93%
+        );
+        width: 150px;
+        height: 30px;
+        font-size: 15px;
+        background-color: aliceblue;
+        border: none;
+      }
+      ul {
+        font-size: 20px;
+        list-style-type: none;
+        text-align: center;
+        padding-top: 50px;
+        gap: 50px;
+      }
+    </style>
+    <form id="todoForm">
+      <input type="text" id="name" placeholder="Ism" required />
+      <input type="text" id="surname" placeholder="Familiya" required />
+      <input type="number" id="age" placeholder="Yosh" required />
+      <input type="tel" id="phone" placeholder="Telefon raqam" required />
+      <input type="date" id="dob" placeholder="Tug‘ilgan sana" required />
+      <button type="submit">Qo‘shish</button>
+    </form>
+
+    <ul id="todoList"></ul>
+    <script src="Java.js"></script>
+  </body>
+</html>
